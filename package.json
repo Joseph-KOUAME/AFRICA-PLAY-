@@ -1,0 +1,10 @@
+{
+  "name": "africa-play",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AFRICA PLAY — modèle minimal de monorepo, à fusionner avec le projet existant",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
